@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Edit</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <input value={{student.name}} type="text" placeholder="enter the name" name="name"/>
+         <input  value={{student.email}} type="text" placeholder="enter the email" name="email"/>
+          <input value={{student.age}} type="number" placeholder="enter the age" name="age"/>
+          <button>Update</button>
+          </form>
+</body>
+</html>
